@@ -72,6 +72,12 @@ Landed_Admin::head( __( 'Stock', 'targt-landed' ), __( 'Valued at landed cost wh
 	</a>
 </div>
 
+<?php
+if ( (int) $landed_sum->low_n + (int) $landed_sum->out_n > 0 ) {
+	Landed_Promo::hint( __( 'Landed Pro turns products that need ordering into purchase orders per supplier, rounded to minimum order and carton size.', 'targt-landed' ) );
+}
+?>
+
 <div class="landed-row">
 	<div class="landed-card wide">
 		<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">

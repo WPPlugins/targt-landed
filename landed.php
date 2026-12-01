@@ -3,7 +3,7 @@
  * Plugin Name:       TARGT Landed – Inventory Forecasting & Reorder Planning
  * Plugin URI:        https://targtsales.com/landed/
  * Description:       Sales and stock analysis, demand forecasting and supplier lead times for WooCommerce, with true landed cost.
- * Version:           0.3.2
+ * Version:           0.3.3
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LANDED_VERSION', '0.3.2' );
+define( 'LANDED_VERSION', '0.3.3' );
 define( 'LANDED_DB_VERSION', '2' );
 define( 'LANDED_FILE', __FILE__ );
 define( 'LANDED_DIR', plugin_dir_path( __FILE__ ) );
@@ -34,6 +34,7 @@ require_once LANDED_DIR . 'includes/class-landed-forecast.php';
 require_once LANDED_DIR . 'includes/class-landed-cron.php';
 require_once LANDED_DIR . 'includes/class-landed-rest.php';
 require_once LANDED_DIR . 'includes/class-landed-admin.php';
+require_once LANDED_DIR . 'includes/class-landed-promo.php';
 
 register_activation_hook( __FILE__, array( 'Landed_Install', 'activate' ) );
 register_deactivation_hook( __FILE__, array( 'Landed_Install', 'deactivate' ) );
@@ -65,6 +66,7 @@ add_action(
 		Landed_Products::init();
 		Landed_REST::init();
 		if ( is_admin() ) {
+			Landed_Promo::init();
 			Landed_Admin::init();
 		}
 		/**

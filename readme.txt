@@ -5,7 +5,7 @@ Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 0.3.2
+Stable tag: 0.3.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -28,6 +28,8 @@ Built for stores that import: long lead times, landed cost in your own currency,
 = TARGT Landed Pro =
 
 TARGT Landed Pro is a separate, paid add-on that adds purchasing: reorder suggestions rounded to MOQ and carton size, purchase orders, a weekly digest email, a container fill planner, a cash-flow view of supplier payments and live exchange rates. You don't need it to use anything described above. See https://targtsales.com/landed/
+
+The free plugin has a Landed Pro screen in the Landed menu, a "Get Pro" link on the Plugins screen and two short hints (on Stock and Settings) that describe the add-on. They link to the TARGT website, never limit a free feature, and disappear once Landed Pro is active.
 
 = Data and privacy =
 
@@ -64,6 +66,11 @@ For every simple product and variation:
 * A product is flagged when stock plus stock on order covers less than lead time + safety stock + the warning buffer.
 
 == Changelog ==
+
+= 0.3.3 =
+* New Landed Pro screen in the Landed menu that lists what the paid add-on adds, with a link to plans and pricing.
+* "Get Pro" link on the Plugins screen, and short Landed Pro hints on the Stock and Settings screens.
+* All of these are hidden while Landed Pro is active. Every free feature works exactly as before, and the plugin still contacts no outside service.
 
 = 0.3.2 =
 * Security: every admin request that reads input now checks a nonce and the user's capability. The Sales chart style is saved through its own nonced action, and filters, search and paging links carry a nonce.

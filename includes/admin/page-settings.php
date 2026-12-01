@@ -58,6 +58,7 @@ Landed_Admin::head( __( 'Settings', 'targt-landed' ), __( 'Forecast rules, excha
 			<?php endforeach; ?>
 			<?php do_action( 'landed_settings_fx_fields', $landed_s ); ?>
 		</div>
+		<?php Landed_Promo::hint( __( 'Landed Pro can update these exchange rates automatically every day.', 'targt-landed' ) ); ?>
 	</div>
 
 	<?php
